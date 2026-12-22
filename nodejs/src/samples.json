@@ -1,0 +1,96 @@
+{
+  "bank": {
+    "referenceId": "00000000-0000-4000-8000-000000000199",
+    "decode": "DEMO-SLIP-QR-199",
+    "transRef": "DEMO00000199",
+    "dateTime": "2026-12-22T03:30:00.000Z",
+    "amount": 199,
+    "ref1": null,
+    "ref2": null,
+    "ref3": null,
+    "receiver": {
+      "account": {
+        "name": "ร้านตัวอย่าง",
+        "bank": {
+          "account": "xxx-x-x1234-x"
+        },
+        "proxy": {
+          "type": "NATID",
+          "account": "xxx-x-x1234-x"
+        }
+      },
+      "bank": {
+        "id": "004",
+        "name": "ธนาคารกสิกรไทย"
+      }
+    },
+    "sender": {
+      "account": {
+        "name": "ลูกค้าตัวอย่าง",
+        "bank": {
+          "account": "xxx-x-x5678-x"
+        }
+      },
+      "bank": {
+        "id": "004",
+        "name": "ธนาคารกสิกรไทย"
+      }
+    }
+  },
+  "wallet": {
+    "referenceId": "00000000-0000-4000-8000-000000000199",
+    "transactionId": "DEMO-WALLET-199",
+    "dateTime": "2026-12-22T03:30:00.000Z",
+    "decode": "DEMO-SLIP-QR-199",
+    "amount": 199,
+    "message": "โอนจ่ายค่าบริการ",
+    "receiver": {
+      "account": {
+        "name": "ร้านตัวอย่าง",
+        "mobileNumber": "08xxxx1234"
+      }
+    },
+    "sender": {
+      "account": {
+        "name": "ลูกค้าตัวอย่าง",
+        "mobileNumber": "08xxxx5678"
+      }
+    }
+  },
+  "account": {
+    "shopName": "ร้านตัวอย่าง",
+    "package": "BASIC-1",
+    "packageExpiredDate": "2027-01-22T00:00:00.000Z",
+    "tokenLimit": 400,
+    "tokenRemaining": 200,
+    "creditRemaining": 0,
+    "autoRenewalPackage": false,
+    "checkSlipByCredit": true,
+    "quotaQrLimit": 100,
+    "quotaQrRemaining": 10,
+    "tokenPerSlip": 0.25,
+    "estimatedQuotaSlip": 300
+  },
+  "queue": {
+    "queueId": "00000000-0000-4000-8000-000000000042"
+  },
+  "messages": {
+    "200": "Success.",
+    "200000": "Slip found.",
+    "200001": "Get Info Success.",
+    "200200": "Slip is valid.",
+    "200202": "successfully queue.",
+    "200401": "Recipient Account Not Match.",
+    "200402": "Transfer Amount Not Match.",
+    "200403": "Transfer Date Not Match.",
+    "200404": "Slip not found.",
+    "200406": "QR Code is not support.",
+    "200501": "Slip is Duplicated.",
+    "400001": "QR Code is missing.",
+    "400002": "File is Incorrect.",
+    "400003": "Reference Id is Invalid.",
+    "400004": "Image url format is not Valid.",
+    "400005": "Base64 format is not Valid.",
+    "401001": "Authentication Token Mismatch."
+  }
+}
