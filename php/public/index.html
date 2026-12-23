@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Slip2Go API Playground · PHP</title>
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap head">
+        <div class="brand">
+          <img src="/logo.svg" width="120" height="36" alt="Slip2Go" /><span>PHP Playground</span>
+        </div>
+        <div id="modes" role="group" aria-label="โหมดเชื่อมต่อ">
+          <button data-mode="test" aria-pressed="true"><i></i>Test</button>
+          <button data-mode="live" aria-pressed="false"><i></i>Live</button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div>
+          <h1>ทดลองใช้ Slip2Go API</h1>
+          <p id="notice">ทดลองด้วยข้อมูลจำลองในเครื่อง ไม่ใช้คีย์และไม่หักโควตา</p>
+        </div>
+        <a id="docs" href="https://slip2go.com/guide" target="_blank" rel="noopener noreferrer"
+          >เปิดคู่มือ API <span aria-hidden="true">↗</span></a
+        >
+      </div>
+      <form id="play" autocomplete="off" method="post">
+        <fieldset id="controls">
+          <legend class="sr">ตั้งค่าคำขอ</legend>
+          <div id="connection" hidden>
+            <label
+              >Slip2Go Connect URL<input
+                id="origin"
+                name="origin"
+                type="url"
+                inputmode="url"
+                placeholder="https://connect.slip2go.com"
+                autocomplete="off"
+            /></label>
+            <label
+              ><span id="keyLabel">REST Secret Key</span
+              ><input type="password" name="key" id="key" autocomplete="off" spellcheck="false"
+            /></label>
+            <p id="connectionNote"></p>
+          </div>
+          <div class="workspace">
+            <aside class="panel">
+              <h2>เลือก API <span class="count">11</span></h2>
+              <nav aria-label="เลือก API" id="menu"></nav>
+              <label class="sr" for="mobileApi">เลือก API</label
+              ><select id="mobileApi"></select>
+            </aside>
+            <section id="request" class="panel">
+              <div class="row">
+                <h2>ตั้งค่าคำขอ</h2>
+                <button type="button" id="reset">เริ่มใหม่</button>
+              </div>
+              <div class="route"><span id="method"></span><code id="path"></code></div>
+              <div id="fields"></div>
+              <div id="condition"></div>
+              <div id="sample"></div>
+              <div class="action">
+                <button type="submit" id="run">
+                  <span id="actionText">ส่งตรวจสลิป</span
+                  ><span class="arrow" aria-hidden="true">→</span>
+                </button>
+                <p id="tip"></p>
+              </div>
+            </section>
+            <section class="panel" id="output" aria-busy="false" aria-label="ผลลัพธ์">
+              <div class="row">
+                <h2>ผลลัพธ์</h2>
+                <span id="source">Test</span><span id="timing"></span>
+              </div>
+              <div id="status" role="status" aria-live="polite"></div>
+              <div id="summary"></div>
+              <div id="codePanel" hidden>
+                <div class="toolbar">
+                  <div id="tabs" role="group" aria-label="เลือกข้อมูลที่แสดง"></div>
+                  <button type="button" id="copy">คัดลอก</button>
+                </div>
+                <pre id="json" tabindex="0" aria-label="JSON"></pre>
+              </div>
+            </section>
+          </div>
+        </fieldset>
+      </form>
+      <footer>
+        <span>Slip2Go · PHP</span
+        ><span>เก็บ Secret Key ไว้ที่เซิร์ฟเวอร์เสมอเมื่อนำไปใช้งานจริง</span>
+      </footer>
+    </main>
+  </body>
+</html>
