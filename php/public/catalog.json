@@ -1,0 +1,235 @@
+{
+  "endpoints": [
+    {
+      "id": "qr",
+      "label": "ตรวจด้วย QR Code",
+      "kind": "qr",
+      "path": "/api/verify-slip/qr-code/info",
+      "method": "POST",
+      "verify": true,
+      "wallet": false,
+      "group": "ตรวจสลิปธนาคาร",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/qr-code"
+    },
+    {
+      "id": "image",
+      "label": "ตรวจด้วย Image File",
+      "kind": "file",
+      "path": "/api/verify-slip/qr-image/info",
+      "method": "POST",
+      "verify": true,
+      "wallet": false,
+      "group": "ตรวจสลิปธนาคาร",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/image"
+    },
+    {
+      "id": "base64",
+      "label": "ตรวจด้วย Base64",
+      "kind": "base64",
+      "path": "/api/verify-slip/qr-base64/info",
+      "method": "POST",
+      "verify": true,
+      "wallet": false,
+      "group": "ตรวจสลิปธนาคาร",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/base64"
+    },
+    {
+      "id": "link",
+      "label": "ตรวจด้วย Image Link",
+      "kind": "url",
+      "path": "/api/verify-slip/qr-image-link/info",
+      "method": "POST",
+      "verify": true,
+      "wallet": false,
+      "group": "ตรวจสลิปธนาคาร",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/image-url"
+    },
+    {
+      "id": "wallet-qr",
+      "label": "TrueMoney · QR Code",
+      "kind": "qr",
+      "path": "/api/verify-slip/truemoney/qr-code",
+      "method": "POST",
+      "verify": true,
+      "wallet": true,
+      "group": "TrueMoney",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/truemoney/qr-code"
+    },
+    {
+      "id": "wallet-file",
+      "label": "TrueMoney · Image File",
+      "kind": "file",
+      "path": "/api/verify-slip/truemoney/image",
+      "method": "POST",
+      "verify": true,
+      "wallet": true,
+      "group": "TrueMoney",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/truemoney/image"
+    },
+    {
+      "id": "history",
+      "label": "ดึงข้อมูลสลิปเก่า",
+      "kind": "history",
+      "path": "/api/verify-slip/{referenceId}",
+      "method": "GET",
+      "verify": false,
+      "wallet": false,
+      "group": "ข้อมูลย้อนหลังและร้านค้า",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/slip-history"
+    },
+    {
+      "id": "shop",
+      "label": "ดึงข้อมูลร้านค้า",
+      "kind": "shop",
+      "path": "/api/account/info",
+      "method": "GET",
+      "verify": false,
+      "wallet": false,
+      "group": "ข้อมูลย้อนหลังและร้านค้า",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/account-info"
+    },
+    {
+      "id": "promptpay",
+      "label": "สร้าง PromptPay QR",
+      "kind": "pay",
+      "path": "/api/qr-payment/generate-qr-code",
+      "method": "POST",
+      "verify": false,
+      "wallet": false,
+      "group": "พร้อมเพย์",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/promptpay-qr"
+    },
+    {
+      "id": "promptpay-link",
+      "label": "สร้างลิงก์รูป PromptPay QR",
+      "kind": "pay",
+      "path": "/api/qr-payment/generate-qr-image-link",
+      "method": "POST",
+      "verify": false,
+      "wallet": false,
+      "group": "พร้อมเพย์",
+      "docs": "https://slip2go.com/guide/api-documentation/rest-api/promptpay-qr-url"
+    },
+    {
+      "id": "queue",
+      "label": "Queue API",
+      "kind": "qr",
+      "path": "/api/queue/verify-slip/qr-code",
+      "method": "POST",
+      "verify": true,
+      "wallet": false,
+      "group": "Queue API",
+      "docs": "https://slip2go.com/guide/api-documentation/queue-api/qr-code"
+    }
+  ],
+  "comparison": [
+    [
+      "eq",
+      "เท่ากับ"
+    ],
+    [
+      "gte",
+      "มากกว่าหรือเท่ากับ"
+    ],
+    [
+      "lte",
+      "น้อยกว่าหรือเท่ากับ"
+    ]
+  ],
+  "payTypes": [
+    [
+      "phone_number",
+      "เบอร์โทรศัพท์"
+    ],
+    [
+      "citizen_id",
+      "เลขประจำตัวประชาชน / ผู้เสียภาษี"
+    ],
+    [
+      "e_wallet",
+      "รหัส E-Wallet"
+    ]
+  ],
+  "demo": {
+    "qrCode": "DEMO-SLIP-QR-199",
+    "imageUrl": "https://example.invalid/demo-slip.png",
+    "imageBase64": "data:image/png;base64,REVNTw==",
+    "referenceId": "00000000-0000-4000-8000-000000000199",
+    "accountNumber": "0000001234",
+    "accountNameTH": "ร้านตัวอย่าง",
+    "accountNameEN": "Demo Store",
+    "accountType": "01004",
+    "mobileNumber": "0800001234",
+    "amount": "199.00",
+    "date": "2026-12-22T10:30:00",
+    "promptPayCode": "0800001234",
+    "promptPayType": "phone_number",
+    "accountName": "ร้านตัวอย่าง"
+  },
+  "rules": {
+    "bank": [
+      [
+        "none",
+        "ตรวจสลิปอย่างเดียว"
+      ],
+      [
+        "duplicate",
+        "ตรวจสลิปซ้ำ"
+      ],
+      [
+        "date",
+        "ตรวจวันที่และเวลา"
+      ],
+      [
+        "amount",
+        "ตรวจจำนวนเงิน"
+      ],
+      [
+        "number",
+        "ตรวจเลขบัญชี"
+      ],
+      [
+        "name",
+        "ตรวจชื่อบัญชี"
+      ],
+      [
+        "type",
+        "ตรวจประเภทบัญชี"
+      ],
+      [
+        "all",
+        "ตรวจเลข ชื่อ และประเภทบัญชี"
+      ],
+      [
+        "mismatch",
+        "ข้อมูลบัญชีผู้รับไม่ตรง"
+      ]
+    ],
+    "wallet": [
+      [
+        "none",
+        "ตรวจสลิปอย่างเดียว"
+      ],
+      [
+        "duplicate",
+        "ตรวจสลิปซ้ำ"
+      ],
+      [
+        "date",
+        "ตรวจวันที่และเวลา"
+      ],
+      [
+        "amount",
+        "ตรวจจำนวนเงิน"
+      ],
+      [
+        "mobile",
+        "ตรวจเบอร์มือถือผู้รับ"
+      ],
+      [
+        "mismatch",
+        "เบอร์ผู้รับไม่ตรง"
+      ]
+    ]
+  }
+}
